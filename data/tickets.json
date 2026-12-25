@@ -1,0 +1,8 @@
+[
+  {"sample": 1, "category": "account_access", "description": "My account is locked after several wrong password attempts.", "asset_id": null},
+  {"sample": 2, "category": "device_support", "description": "My laptop screen flickers when I move the lid.", "asset_id": "DEMO-LT-001"},
+  {"sample": 3, "category": "software_requests", "description": "I need a diagram tool installed to draw network plans.", "asset_id": null},
+  {"sample": 4, "category": "device_support", "description": "My keyboard has stopped typing some letters.", "asset_id": "DEMO-KB-002"},
+  {"sample": 5, "category": "ticket_escalation", "description": "The shared printer is down and our whole team cannot print.", "asset_id": "DEMO-PR-003"},
+  {"sample": 6, "category": "device_support", "description": "My monitor does not turn on.", "asset_id": null}
+]
