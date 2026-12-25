@@ -76,4 +76,3 @@ Result: 28 passed, 1 warning. The model is faked, so no API calls are made.
 
 ## Credits
 Learning references: FastAPI documentation, Tech With Tim and Analytics Vidhya videos.
-Built with help from an AI tutor (Claude).
